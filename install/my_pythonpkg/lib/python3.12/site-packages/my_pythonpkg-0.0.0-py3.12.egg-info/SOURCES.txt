@@ -1,0 +1,16 @@
+package.xml
+setup.cfg
+setup.py
+../../build/my_pythonpkg/my_pythonpkg.egg-info/PKG-INFO
+../../build/my_pythonpkg/my_pythonpkg.egg-info/SOURCES.txt
+../../build/my_pythonpkg/my_pythonpkg.egg-info/dependency_links.txt
+../../build/my_pythonpkg/my_pythonpkg.egg-info/entry_points.txt
+../../build/my_pythonpkg/my_pythonpkg.egg-info/requires.txt
+../../build/my_pythonpkg/my_pythonpkg.egg-info/top_level.txt
+../../build/my_pythonpkg/my_pythonpkg.egg-info/zip-safe
+my_pythonpkg/__init__.py
+my_pythonpkg/my_node.py
+resource/my_pythonpkg
+test/test_copyright.py
+test/test_flake8.py
+test/test_pep257.py
